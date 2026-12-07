@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Unfollow All</string>
+    <string name="accessibility_description">Ajuda a executar ações de deixar de seguir que você selecionou. A automação só funciona quando iniciada por você.</string>
+</resources>
